@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T20:26:09+00:00",
+  "checked_at": "2026-12-01T01:52:24+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
@@ -9,22 +9,22 @@
     "https://www.viabcp.com/creditos/bmo-credito-hipotecario/ahorro-local-fondeo-bcp": {
       "ok": true,
       "status": 200,
-      "hash": "d64ee8164df8cac430c7e7698ca221e9a59123cfff12b22dabaaf66ebd80e7cc"
+      "hash": "5f708429b588231ad2fd4047010937fcdf358e12cc51407d1678a83d0792ec7c"
     },
     "https://www.viabcp.com/creditos/credito-hipotecario/hipotecario-compartido": {
       "ok": true,
       "status": 200,
-      "hash": "703a80437abc3ea49c661303ec2467cd738c9b88d74574561fc492922b614b62"
+      "hash": "d4a7a45ca8ed61a6a21e75fc5804160aa0f58f789a7507892ed938a1ddc2781d"
     },
     "https://www.viabcp.com/creditos/credito-hipotecario/fiador-solidario": {
       "ok": true,
       "status": 200,
-      "hash": "bea2631e8a18e8c3ec713454328a9883dd26e5a4715b8da8cfa48f6ca26c8df6"
+      "hash": "906d5b66a63a7231a3ff41b40a713954e451557aa0b8c13a59335348cb00c029"
     },
     "https://interbank.pe/creditos/creditos-hipotecarios/hipotecario-duo": {
       "ok": true,
       "status": 200,
-      "hash": "567eb811c93a4f78186790ee71a204d0fe57f7ac75faf286edadfa8f0a850eb1"
+      "hash": "17513f09ff620c3872e0cbd0065c70394a7b58538ef49af7361a6bc8d8042c5a"
     },
     "https://www.bbva.pe/personas/productos/prestamos/credito-hipotecario/hipotecario-bbva.html": {
       "ok": false,
@@ -46,9 +46,15 @@
     "https://nexoinmobiliario.pe/departamentos/magdalena-del-mar-3-dormitorios": {
       "ok": true,
       "status": 200,
-      "hash": "bae43c423d66907b0f1e144cce4de6e9e353877688d01556c1d4dba2bf619b4f"
+      "hash": "4771cd49c83bc9381293498bd8bdcf84f0d1fc81de36b9df320a9e80c9ea2881"
     }
   },
-  "changed_sources": [],
+  "changed_sources": [
+    "BCP · Hipotecario Ahorro Local",
+    "BCP · Hipotecario Compartido",
+    "BCP · Hipotecario Joven con fiador",
+    "Interbank · Hipotecario Dúo",
+    "Nexo Inmobiliario · Magdalena 3 dormitorios"
+  ],
   "auto_candidates_found": 0
 }
