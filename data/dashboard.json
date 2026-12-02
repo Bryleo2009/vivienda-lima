@@ -1,5 +1,5 @@
 {
-  "updated_at": "01/12/2026",
+  "updated_at": "02/12/2026",
   "profile": {
     "your_income": 4000,
     "current_savings": 20000,
@@ -295,8 +295,6 @@
   "source_changes": [
     "BCP · Hipotecario Ahorro Local",
     "BCP · Hipotecario Compartido",
-    "BCP · Hipotecario Joven con fiador",
-    "Interbank · Hipotecario Dúo",
-    "Nexo Inmobiliario · Magdalena 3 dormitorios"
+    "BCP · Hipotecario Joven con fiador"
   ]
 }

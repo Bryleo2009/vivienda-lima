@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T01:52:24+00:00",
+  "checked_at": "2026-12-02T10:45:25+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
@@ -9,17 +9,17 @@
     "https://www.viabcp.com/creditos/bmo-credito-hipotecario/ahorro-local-fondeo-bcp": {
       "ok": true,
       "status": 200,
-      "hash": "5f708429b588231ad2fd4047010937fcdf358e12cc51407d1678a83d0792ec7c"
+      "hash": "b61855b0a6e09012447ac11c62ca9980ab0dfbf439477d0411ad8548b5d27dca"
     },
     "https://www.viabcp.com/creditos/credito-hipotecario/hipotecario-compartido": {
       "ok": true,
       "status": 200,
-      "hash": "d4a7a45ca8ed61a6a21e75fc5804160aa0f58f789a7507892ed938a1ddc2781d"
+      "hash": "78cde62d916988ccd2c3807efcd6c4947391fa50a4b9748aeeee909f926680ff"
     },
     "https://www.viabcp.com/creditos/credito-hipotecario/fiador-solidario": {
       "ok": true,
       "status": 200,
-      "hash": "906d5b66a63a7231a3ff41b40a713954e451557aa0b8c13a59335348cb00c029"
+      "hash": "0bfa0d9f129300d1371d4d07a5fb41c8368965e3a2e7cc0a2708d84217158583"
     },
     "https://interbank.pe/creditos/creditos-hipotecarios/hipotecario-duo": {
       "ok": true,
@@ -52,9 +52,7 @@
   "changed_sources": [
     "BCP · Hipotecario Ahorro Local",
     "BCP · Hipotecario Compartido",
-    "BCP · Hipotecario Joven con fiador",
-    "Interbank · Hipotecario Dúo",
-    "Nexo Inmobiliario · Magdalena 3 dormitorios"
+    "BCP · Hipotecario Joven con fiador"
   ],
   "auto_candidates_found": 0
 }
