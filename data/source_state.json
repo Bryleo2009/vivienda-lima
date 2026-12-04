@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-03T15:00:14+00:00",
+  "checked_at": "2026-12-04T20:43:38+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
       "status": 200,
-      "hash": "842f3072f9f72283cb33f99bc8061e94a0e39d8ec9e46731f5f3a4c321c3c2c9"
+      "hash": "7048029b520258b7e212b9535d6eafcd9934ed9a71b082820eb7795993499b13"
     },
     "https://www.viabcp.com/creditos/bmo-credito-hipotecario/ahorro-local-fondeo-bcp": {
       "ok": true,
@@ -50,9 +50,8 @@
     }
   },
   "changed_sources": [
-    "BCP · Hipotecario Ahorro Local",
-    "BCP · Hipotecario Compartido",
-    "BCP · Hipotecario Joven con fiador"
+    "Scotiabank · Crédito Hipotecario / Familiar",
+    "Scotiabank · Plan Ahorro Hipotecario"
   ],
   "auto_candidates_found": 0
 }
