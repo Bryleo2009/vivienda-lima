@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T20:43:38+00:00",
+  "checked_at": "2026-12-05T20:22:54+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
@@ -49,9 +49,6 @@
       "hash": "4771cd49c83bc9381293498bd8bdcf84f0d1fc81de36b9df320a9e80c9ea2881"
     }
   },
-  "changed_sources": [
-    "Scotiabank · Crédito Hipotecario / Familiar",
-    "Scotiabank · Plan Ahorro Hipotecario"
-  ],
+  "changed_sources": [],
   "auto_candidates_found": 0
 }
