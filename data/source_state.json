@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T01:54:01+00:00",
+  "checked_at": "2026-12-08T23:29:31+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
@@ -49,8 +49,6 @@
       "hash": "292e2c871020f7018fc1d0bf4eab9bd9cd870bcca449d7a1b1893786c62388b2"
     }
   },
-  "changed_sources": [
-    "Nexo Inmobiliario · Magdalena 3 dormitorios"
-  ],
+  "changed_sources": [],
   "auto_candidates_found": 0
 }
