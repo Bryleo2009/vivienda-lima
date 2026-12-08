@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T20:24:25+00:00",
+  "checked_at": "2026-12-08T01:54:01+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
@@ -46,9 +46,11 @@
     "https://nexoinmobiliario.pe/departamentos/magdalena-del-mar-3-dormitorios": {
       "ok": true,
       "status": 200,
-      "hash": "4771cd49c83bc9381293498bd8bdcf84f0d1fc81de36b9df320a9e80c9ea2881"
+      "hash": "292e2c871020f7018fc1d0bf4eab9bd9cd870bcca449d7a1b1893786c62388b2"
     }
   },
-  "changed_sources": [],
+  "changed_sources": [
+    "Nexo Inmobiliario · Magdalena 3 dormitorios"
+  ],
   "auto_candidates_found": 0
 }
