@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-10T02:55:24+00:00",
+  "checked_at": "2026-12-11T05:48:09+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
       "status": 200,
-      "hash": "7048029b520258b7e212b9535d6eafcd9934ed9a71b082820eb7795993499b13"
+      "hash": "48cdb834ea90ebf1b7a10fed94cc97b8e531482d91181ae064d1358fd72a4943"
     },
     "https://www.viabcp.com/creditos/bmo-credito-hipotecario/ahorro-local-fondeo-bcp": {
       "ok": true,
@@ -46,9 +46,13 @@
     "https://nexoinmobiliario.pe/departamentos/magdalena-del-mar-3-dormitorios": {
       "ok": true,
       "status": 200,
-      "hash": "292e2c871020f7018fc1d0bf4eab9bd9cd870bcca449d7a1b1893786c62388b2"
+      "hash": "d1a4690422093363b3363503fadd54e8a339b3e9d7e8af3dd45a5500c249524a"
     }
   },
-  "changed_sources": [],
+  "changed_sources": [
+    "Scotiabank · Crédito Hipotecario / Familiar",
+    "Scotiabank · Plan Ahorro Hipotecario",
+    "Nexo Inmobiliario · Magdalena 3 dormitorios"
+  ],
   "auto_candidates_found": 0
 }
