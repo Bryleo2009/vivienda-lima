@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T05:48:09+00:00",
+  "checked_at": "2026-12-12T05:47:35+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
@@ -24,7 +24,7 @@
     "https://interbank.pe/creditos/creditos-hipotecarios/hipotecario-duo": {
       "ok": true,
       "status": 200,
-      "hash": "17513f09ff620c3872e0cbd0065c70394a7b58538ef49af7361a6bc8d8042c5a"
+      "hash": "7731f4f4e44240095451e0e5a35a2d8a1e1cfab12b8e22f73fcac1cb876026af"
     },
     "https://www.bbva.pe/personas/productos/prestamos/credito-hipotecario/hipotecario-bbva.html": {
       "ok": false,
@@ -50,9 +50,7 @@
     }
   },
   "changed_sources": [
-    "Scotiabank · Crédito Hipotecario / Familiar",
-    "Scotiabank · Plan Ahorro Hipotecario",
-    "Nexo Inmobiliario · Magdalena 3 dormitorios"
+    "Interbank · Hipotecario Dúo"
   ],
   "auto_candidates_found": 0
 }
