@@ -1,5 +1,5 @@
 {
-  "updated_at": "13/12/2026",
+  "updated_at": "14/12/2026",
   "profile": {
     "your_income": 4000,
     "current_savings": 20000,
@@ -292,7 +292,5 @@
     }
   },
   "auto_properties": [],
-  "source_changes": [
-    "Interbank · Hipotecario Dúo"
-  ]
+  "source_changes": []
 }

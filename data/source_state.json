@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T04:19:31+00:00",
+  "checked_at": "2026-12-14T03:43:56+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
@@ -49,8 +49,6 @@
       "hash": "d1a4690422093363b3363503fadd54e8a339b3e9d7e8af3dd45a5500c249524a"
     }
   },
-  "changed_sources": [
-    "Interbank · Hipotecario Dúo"
-  ],
+  "changed_sources": [],
   "auto_candidates_found": 0
 }
