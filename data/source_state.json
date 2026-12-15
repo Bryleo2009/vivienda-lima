@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T03:43:56+00:00",
+  "checked_at": "2026-12-15T09:59:57+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
@@ -14,17 +14,17 @@
     "https://www.viabcp.com/creditos/credito-hipotecario/hipotecario-compartido": {
       "ok": true,
       "status": 200,
-      "hash": "e1d2a3a34455f68fb7cd607023bfa2650e4c2cf35a61d6ea6ee772957bdcf753"
+      "hash": "384e4d76ef28e8cb8cb1f29cdfbf74d9fd0e40b334ebb40ef8e796267bdbcd33"
     },
     "https://www.viabcp.com/creditos/credito-hipotecario/fiador-solidario": {
       "ok": true,
       "status": 200,
-      "hash": "529e1e9258fc05280c794b2840af5bf96159a7456a0ce966e73b54f49ec3c527"
+      "hash": "80ed48e85863f6389bd1179fca1a4e9cccb9dfd62915df7af5b3a4abdb9b22c7"
     },
     "https://interbank.pe/creditos/creditos-hipotecarios/hipotecario-duo": {
       "ok": true,
       "status": 200,
-      "hash": "ced28e80ef0de4e987afddd00c28409b740775cb697c1c0864292d8da2bb638a"
+      "hash": "17513f09ff620c3872e0cbd0065c70394a7b58538ef49af7361a6bc8d8042c5a"
     },
     "https://www.bbva.pe/personas/productos/prestamos/credito-hipotecario/hipotecario-bbva.html": {
       "ok": false,
@@ -49,6 +49,10 @@
       "hash": "d1a4690422093363b3363503fadd54e8a339b3e9d7e8af3dd45a5500c249524a"
     }
   },
-  "changed_sources": [],
+  "changed_sources": [
+    "BCP · Hipotecario Compartido",
+    "BCP · Hipotecario Joven con fiador",
+    "Interbank · Hipotecario Dúo"
+  ],
   "auto_candidates_found": 0
 }
