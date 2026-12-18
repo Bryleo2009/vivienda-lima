@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T17:53:31+00:00",
+  "checked_at": "2026-12-18T17:40:33+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
@@ -24,7 +24,7 @@
     "https://interbank.pe/creditos/creditos-hipotecarios/hipotecario-duo": {
       "ok": true,
       "status": 200,
-      "hash": "e43373d5cb0b4d23e379d798322fc4ddc04f469312558ba243a9acaf5c6448ad"
+      "hash": "f97e86be14d3d29482b896380414832ebcc19383469ecc7fe5130709b7f40549"
     },
     "https://www.bbva.pe/personas/productos/prestamos/credito-hipotecario/hipotecario-bbva.html": {
       "ok": false,
