@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T19:14:26+00:00",
+  "checked_at": "2026-12-23T18:57:11+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
@@ -9,17 +9,17 @@
     "https://www.viabcp.com/creditos/bmo-credito-hipotecario/ahorro-local-fondeo-bcp": {
       "ok": true,
       "status": 200,
-      "hash": "b5c62d5b6d2d3663980d0bcd90c419bca5fc7f47d6d8c54d8341488e10c87222"
+      "hash": "b462b862494cc6c7a40dd796fe52d85338503e372adb2174b82324196eb53afd"
     },
     "https://www.viabcp.com/creditos/credito-hipotecario/hipotecario-compartido": {
       "ok": true,
       "status": 200,
-      "hash": "ce638578a2bb4566cf9928e403b8e427ea32bf3e791c92ce7b816e58105c10a0"
+      "hash": "7d6a998a27baa5951b54820bfc4642e9b56726963a5f58801e438b718d111d16"
     },
     "https://www.viabcp.com/creditos/credito-hipotecario/fiador-solidario": {
       "ok": true,
       "status": 200,
-      "hash": "529e1e9258fc05280c794b2840af5bf96159a7456a0ce966e73b54f49ec3c527"
+      "hash": "93a7655b22d4885448fea1bfd222a190f390fce29b0bda030bc7496f34b52c5c"
     },
     "https://interbank.pe/creditos/creditos-hipotecarios/hipotecario-duo": {
       "ok": true,
@@ -50,8 +50,7 @@
     }
   },
   "changed_sources": [
-    "Scotiabank · Crédito Hipotecario / Familiar",
-    "Scotiabank · Plan Ahorro Hipotecario",
+    "BCP · Hipotecario Ahorro Local",
     "BCP · Hipotecario Compartido",
     "BCP · Hipotecario Joven con fiador"
   ],
