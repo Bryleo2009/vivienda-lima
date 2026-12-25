@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T18:41:09+00:00",
+  "checked_at": "2026-12-25T18:40:26+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
@@ -9,23 +9,22 @@
     "https://www.viabcp.com/creditos/bmo-credito-hipotecario/ahorro-local-fondeo-bcp": {
       "ok": true,
       "status": 200,
-      "hash": "e98e662f6d3b57dc77ef4429ac9e437e5c2b774e05c43ef113eadb38b4e81b66"
+      "hash": "b462b862494cc6c7a40dd796fe52d85338503e372adb2174b82324196eb53afd"
     },
     "https://www.viabcp.com/creditos/credito-hipotecario/hipotecario-compartido": {
       "ok": true,
       "status": 200,
-      "hash": "05072a04228fe8f1dbc007a23ebff4e4322a34e61c46e82c3c3c51a4edcfed9d"
+      "hash": "7d6a998a27baa5951b54820bfc4642e9b56726963a5f58801e438b718d111d16"
     },
     "https://www.viabcp.com/creditos/credito-hipotecario/fiador-solidario": {
       "ok": true,
       "status": 200,
-      "hash": "93a7655b22d4885448fea1bfd222a190f390fce29b0bda030bc7496f34b52c5c"
+      "hash": "77e5bc09a94530024851d3a86136eb442808b5722b54fc60d29ddaa3492ab79e"
     },
     "https://interbank.pe/creditos/creditos-hipotecarios/hipotecario-duo": {
-      "ok": false,
-      "status": null,
-      "hash": null,
-      "error": "500 Server Error: Internal Server Error for url: https://interbank.pe/creditos/creditos-hipotecarios/hipotecario-duo"
+      "ok": true,
+      "status": 200,
+      "hash": "f97e86be14d3d29482b896380414832ebcc19383469ecc7fe5130709b7f40549"
     },
     "https://www.bbva.pe/personas/productos/prestamos/credito-hipotecario/hipotecario-bbva.html": {
       "ok": false,
@@ -52,7 +51,8 @@
   },
   "changed_sources": [
     "BCP · Hipotecario Ahorro Local",
-    "BCP · Hipotecario Compartido"
+    "BCP · Hipotecario Compartido",
+    "BCP · Hipotecario Joven con fiador"
   ],
   "auto_candidates_found": 0
 }
