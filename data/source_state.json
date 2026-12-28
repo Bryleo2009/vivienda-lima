@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T17:59:57+00:00",
+  "checked_at": "2026-12-28T22:21:14+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
@@ -9,17 +9,17 @@
     "https://www.viabcp.com/creditos/bmo-credito-hipotecario/ahorro-local-fondeo-bcp": {
       "ok": true,
       "status": 200,
-      "hash": "e98e662f6d3b57dc77ef4429ac9e437e5c2b774e05c43ef113eadb38b4e81b66"
+      "hash": "ddb3ba0e3fc963c6834d020a6aedc13978f7d1795abc5d84475369a586708e86"
     },
     "https://www.viabcp.com/creditos/credito-hipotecario/hipotecario-compartido": {
       "ok": true,
       "status": 200,
-      "hash": "7d6a998a27baa5951b54820bfc4642e9b56726963a5f58801e438b718d111d16"
+      "hash": "1ea718475515ddc83d333d45fdb0c0da27c802c5fc937f08d35f209e476a3cf4"
     },
     "https://www.viabcp.com/creditos/credito-hipotecario/fiador-solidario": {
       "ok": true,
       "status": 200,
-      "hash": "93a7655b22d4885448fea1bfd222a190f390fce29b0bda030bc7496f34b52c5c"
+      "hash": "2528da8eed77b71cb5a3c4a1859e8ab99259277bb1249cc762b33bc39f983c86"
     },
     "https://interbank.pe/creditos/creditos-hipotecarios/hipotecario-duo": {
       "ok": true,
@@ -35,7 +35,7 @@
     "https://www.sbs.gob.pe/usuarios/aprende-con-la-sbs/credito-hipotecario-para-vivienda": {
       "ok": true,
       "status": 200,
-      "hash": "f83430517a293abf704efee9143482f5ddb6c837d6b1eaed50719326e7d2d077"
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "https://www.adondevivir.com/departamentos-en-venta-en-pueblo-libre-con-4-dormitorios.html": {
       "ok": false,
@@ -49,6 +49,11 @@
       "hash": "d1a4690422093363b3363503fadd54e8a339b3e9d7e8af3dd45a5500c249524a"
     }
   },
-  "changed_sources": [],
+  "changed_sources": [
+    "BCP · Hipotecario Ahorro Local",
+    "BCP · Hipotecario Compartido",
+    "BCP · Hipotecario Joven con fiador",
+    "SBS · Crédito hipotecario para vivienda"
+  ],
   "auto_candidates_found": 0
 }
