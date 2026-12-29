@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T22:21:14+00:00",
+  "checked_at": "2026-12-29T19:53:22+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
@@ -9,22 +9,23 @@
     "https://www.viabcp.com/creditos/bmo-credito-hipotecario/ahorro-local-fondeo-bcp": {
       "ok": true,
       "status": 200,
-      "hash": "ddb3ba0e3fc963c6834d020a6aedc13978f7d1795abc5d84475369a586708e86"
+      "hash": "d6414cfb1098f084d765bd4eadbb85da7a1ea28ba94f21f0dc1c69effe9cb4c8"
     },
     "https://www.viabcp.com/creditos/credito-hipotecario/hipotecario-compartido": {
       "ok": true,
       "status": 200,
-      "hash": "1ea718475515ddc83d333d45fdb0c0da27c802c5fc937f08d35f209e476a3cf4"
+      "hash": "e696d073da6b0d19f62fbcadce29a25e1d84ef27734f030238d4873fad4bd26e"
     },
     "https://www.viabcp.com/creditos/credito-hipotecario/fiador-solidario": {
       "ok": true,
       "status": 200,
-      "hash": "2528da8eed77b71cb5a3c4a1859e8ab99259277bb1249cc762b33bc39f983c86"
+      "hash": "319d30b2ae70d9894a19748bfd8f7a23790db4e3bb2f4894f3be3d3a4836e545"
     },
     "https://interbank.pe/creditos/creditos-hipotecarios/hipotecario-duo": {
-      "ok": true,
-      "status": 200,
-      "hash": "f97e86be14d3d29482b896380414832ebcc19383469ecc7fe5130709b7f40549"
+      "ok": false,
+      "status": null,
+      "hash": null,
+      "error": "500 Server Error: Internal Server Error for url: https://interbank.pe/creditos/creditos-hipotecarios/hipotecario-duo"
     },
     "https://www.bbva.pe/personas/productos/prestamos/credito-hipotecario/hipotecario-bbva.html": {
       "ok": false,
@@ -35,7 +36,7 @@
     "https://www.sbs.gob.pe/usuarios/aprende-con-la-sbs/credito-hipotecario-para-vivienda": {
       "ok": true,
       "status": 200,
-      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "hash": "f83430517a293abf704efee9143482f5ddb6c837d6b1eaed50719326e7d2d077"
     },
     "https://www.adondevivir.com/departamentos-en-venta-en-pueblo-libre-con-4-dormitorios.html": {
       "ok": false,
