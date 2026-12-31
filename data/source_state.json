@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-30T19:26:51+00:00",
+  "checked_at": "2026-12-31T19:47:07+00:00",
   "sources": {
     "https://www.scotiabank.com.pe/Personas/Prestamos/Creditos/Hipotecario": {
       "ok": true,
       "status": 200,
-      "hash": "04cbedde9598ea8f5358f3d9575cfd83529f2884c02a1aab6d58f5727cfb7140"
+      "hash": "cee45868fb15cfaa0ef279840fbe3816ba656cffb5634c2bdd87bb946d4b3fad"
     },
     "https://www.viabcp.com/creditos/bmo-credito-hipotecario/ahorro-local-fondeo-bcp": {
       "ok": true,
@@ -22,10 +22,9 @@
       "hash": "319d30b2ae70d9894a19748bfd8f7a23790db4e3bb2f4894f3be3d3a4836e545"
     },
     "https://interbank.pe/creditos/creditos-hipotecarios/hipotecario-duo": {
-      "ok": false,
-      "status": null,
-      "hash": null,
-      "error": "500 Server Error: Internal Server Error for url: https://interbank.pe/creditos/creditos-hipotecarios/hipotecario-duo"
+      "ok": true,
+      "status": 200,
+      "hash": "f97e86be14d3d29482b896380414832ebcc19383469ecc7fe5130709b7f40549"
     },
     "https://www.bbva.pe/personas/productos/prestamos/credito-hipotecario/hipotecario-bbva.html": {
       "ok": false,
@@ -36,7 +35,7 @@
     "https://www.sbs.gob.pe/usuarios/aprende-con-la-sbs/credito-hipotecario-para-vivienda": {
       "ok": true,
       "status": 200,
-      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "hash": "f83430517a293abf704efee9143482f5ddb6c837d6b1eaed50719326e7d2d077"
     },
     "https://www.adondevivir.com/departamentos-en-venta-en-pueblo-libre-con-4-dormitorios.html": {
       "ok": false,
@@ -51,6 +50,8 @@
     }
   },
   "changed_sources": [
+    "Scotiabank · Crédito Hipotecario / Familiar",
+    "Scotiabank · Plan Ahorro Hipotecario",
     "SBS · Crédito hipotecario para vivienda"
   ],
   "auto_candidates_found": 0
